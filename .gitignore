@@ -1,0 +1,25 @@
+# Java
+*.class
+*.jar
+*.war
+target/
+
+# Maven
+.mvn/
+mvn.cmd
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Node
+node_modules/
+build/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
